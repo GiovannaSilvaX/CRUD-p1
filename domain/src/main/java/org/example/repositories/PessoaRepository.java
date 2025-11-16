@@ -9,5 +9,5 @@ public interface PessoaRepository {
     Optional<Pessoa> findById(String id);
     List<Pessoa> findPaginated(int page, int size);
     Pessoa save(Pessoa pessoa);
-    void deleteById(String id);
+    boolean deleteById(String id);
 }
